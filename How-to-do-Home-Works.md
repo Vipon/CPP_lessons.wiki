@@ -1,5 +1,5 @@
 0. Нужно сделать fork основного репозитория курса, для этого нужно нажать на кнопку fork, которая выделена красным на рисунке ниже:
-![](https://github.com/Vipon/CPP_lessons/blob/master/figures/how_to_do_home_work/1_step.png)
+![](https://github.com/Vipon/CPP_lessons/blob/master/figures/how_to_do_home_work/0_step.png)
 
 1. Выкачиваете свой fork к себе на рабочий компьютёр:
 ```
