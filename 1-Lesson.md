@@ -2,7 +2,7 @@
 
 * Новое значение ключевого слова **auto** в **С++11** - [auto.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/auto.cpp)
 
-* Ссылочные переменные
+* Ссылочные переменные - [references.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/references.cpp)
 
 * Функции
   * Перегрузка функций - одно имя, множество значений (**сигнатур**) - [cppswap.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/cppswap.cpp), [cswap.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/cswap.cpp)
