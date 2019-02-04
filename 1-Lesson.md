@@ -4,15 +4,15 @@
 
 * Ссылочные переменные - [references.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/references.cpp)
 
-* Функции
-  * Перегрузка функций - одно имя, множество значений (**сигнатур**) - [cppswap.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/cppswap.cpp), [cswap.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/cswap.cpp)
-  * Шаблоны **template, typename** - [swap_template.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/swap_template.cpp)
+* Функции - [cswap.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/cswap.cpp), [cppswap.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/cppswap.cpp),  [swap_template.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/swap_template.cpp)
+  * Перегрузка функций - одно имя, множество значений (**сигнатур**)
+  * Шаблоны **template, typename**
   * Ограничения шаблонов
-  * Явная специализация - [swap_template.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/swap_template.cpp)
-  * Использование ссылок в качестве параметров функций - [swap_template.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/swap_template.cpp)
+  * Явная специализация
+  * Использование ссылок в качестве параметров функций
   * Ключевое слово **inline**
 
-* Шаблоны функций для двух и более типов
+* Шаблоны функций для двух и более типов - [multiple_template.cpp](https://github.com/Vipon/CPP_lessons/blob/master/1_Lesson/multiple_template.cpp)
   * Проблемы с определением возвращаемого значения 
   * Новое ключевое слово **decltype** в **С++11**
   * Решение проблемы определения возвращаемого значения с помощью **auto** и **decltype** в **С++11**
