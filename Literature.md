@@ -5,3 +5,5 @@ For experts: [Scott Meyers. EffectiveModern C++](https://drive.google.com/open?i
 Algorithms: [Robert Sedzhvik. Algorithms C++](https://drive.google.com/open?id=1Dt3BH6DjNsnVgiYD_BtPxX2SfBnmuUzr)
 
 Refresh C knowledge: [Stephen Prata. C language.](https://drive.google.com/open?id=12IW9BDQYjh2bK21_GxGYE-FRpyWyRmEJ)
+
+Git cookbook: [ProGit](https://drive.google.com/open?id=1gOJWCjMpWHiRA_WiSmrJ8H-AAITLDaQ1)
