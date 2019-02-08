@@ -7,11 +7,11 @@ func(a);
 
 Соответсвенно, достаточно много ошибок программистов можно выявить ещё до этапа компиляции, в чём помогают различные статические анализаторы кода. В нашем образовательном проекте используется clang-tidy, потому что помимо проверки он так же даёт советы по исправлению и улучшению кода. Например, он может найти устаревшие участи кода, которые можно заменить на более надёжные соверменные аналоги:
 ```
-/home/valerii/workspace/CPP_lessons/1_Lesson/cswap.cpp:8:14: warning: use nullptr [modernize-use-nullptr,-warnings-as-errors]
+/home/valerii/workspace/CPP_lessons/1_Lesson/cswap.cpp:8:14: warning: use nullptr [modernize-use-nullptr]
     if (a == NULL || b == NULL)
              ^~~~
              nullptr
-/home/valerii/workspace/CPP_lessons/1_Lesson/cswap.cpp:8:27: warning: use nullptr [modernize-use-nullptr,-warnings-as-errors]
+/home/valerii/workspace/CPP_lessons/1_Lesson/cswap.cpp:8:27: warning: use nullptr [modernize-use-nullptr]
     if (a == NULL || b == NULL)
                           ^~~~~
                           nullptr
