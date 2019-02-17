@@ -1,1 +1,1 @@
-1) [Home Works ФОПФ 1 курс 2 семеср 2019](https://docs.google.com/spreadsheets/d/1678Ywl31HYP3PYZrnQB_NX1TWq6iEA0RoblHgQgBEwU/edit?usp=sharing)
+1) [МФТИ ФОПФ 1 курс 2 семеср 2019](https://docs.google.com/spreadsheets/d/1678Ywl31HYP3PYZrnQB_NX1TWq6iEA0RoblHgQgBEwU/edit?usp=sharing)
