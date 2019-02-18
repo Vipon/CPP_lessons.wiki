@@ -2,7 +2,7 @@
 
 * Повторение областей видимости из языка С.
 
-* Пространства имён в С++, ключевое слово **namespace**.
+* Пространства имён в С++, ключевое слово **namespace**. [testNamespace.cpp](https://github.com/Vipon/CPP_lessons/blob/master/2_Lesson/testNamespace.cpp)
 
 * Знакомство с классами в С++:
   * Объявление класса, ключевое слово  **class**.
