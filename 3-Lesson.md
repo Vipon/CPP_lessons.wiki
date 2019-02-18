@@ -1,6 +1,6 @@
 * Продолжение знакомства с сылками: **lvalue** и **rvalue**.
 
-* Усовершенствование класса **String** - [String.cpp](https://github.com/Vipon/CPP_lessons/blob/master/3_Lesson/String.cpp)
+* Усовершенствование класса **String** - [String.h](https://github.com/Vipon/CPP_lessons/blob/master/3_Lesson/String.h), [String.cpp](https://github.com/Vipon/CPP_lessons/blob/master/3_Lesson/String.cpp)
   * Списки инициализации в конструкторах.
   * Конструктор копирования, знакомство с **move** конструктором.
   * Ключевое слово **const** в методах класса.
