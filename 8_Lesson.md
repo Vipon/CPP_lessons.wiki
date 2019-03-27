@@ -5,7 +5,7 @@
    * Перечисления (enum).
    * Ссылки и указатели.
    * Нельзя использовать типы с плавающей запятой (float, double)! Исторические проблемы с плавучкой.
-3) Рекурсивное использование шаблонов.
+3) Рекурсивное использование шаблонов. - [recursiveTemplate.h](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/recursiveTemplate/recursiveTemplate.h), [recursiveTemplateTest.cpp](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/recursiveTemplate/recursiveTemplateTest.cpp)
 4) Использование нескольких параметров типа.
 5) Параметры типа по умолчанию в шаблонах.
    * template<class T = int> (можно использовать в шаблонах класса, нельзя в функциях (исторически)).
