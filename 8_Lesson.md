@@ -10,7 +10,7 @@
 5) Параметры типа по умолчанию в шаблонах. - [stack.h](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/stack/stack.h), [stackTest.cpp](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/stack/stackTest.cpp)
    * template<class T = int> (можно использовать в шаблонах класса, нельзя в функциях (исторически)).
    * template<int val = 0> (и там и там можно использовать).
-6) Специализация шаблона.
+6) Специализация шаблона. - [explicitStackTest.cpp](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/explicitStack/explicitStackTest.cpp)
    * Неявное создание экземпляра **vector<double> arr;**.
    * Явное создание экземпляра **template class vector<double>;**.
    * Явная специализация шаблона класса. template <> class ClassName<TypeName> {}.
