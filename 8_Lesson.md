@@ -1,6 +1,6 @@
 # Шаблонные классы
-1) Определение шаблона класса. - [simpleTemplate.h](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/simpleTemplate/simpleTemplate.h) [simpleTemplateTest.cpp](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/simpleTemplate/simpleTemplateTest.cpp)
-2) Нетипизированные аргументы - аргументы-выражения. Нельзя изменять подобные аргументы или получить их адресс. - [nonTypeTemplate.h](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/nonTypeTemplate/nonTypeTemplate.h ) [nonTypeTemplateTest.cpp](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/nonTypeTemplate/nonTypeTemplateTest.cpp) 
+1) Определение шаблона класса. - [simpleTemplate.h](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/simpleTemplate/simpleTemplate.h), [simpleTemplateTest.cpp](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/simpleTemplate/simpleTemplateTest.cpp)
+2) Нетипизированные аргументы - аргументы-выражения. Нельзя изменять подобные аргументы или получить их адресс. - [nonTypeTemplate.h](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/nonTypeTemplate/nonTypeTemplate.h), [nonTypeTemplateTest.cpp](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/nonTypeTemplate/nonTypeTemplateTest.cpp) 
    * Целочисленные типы.
    * Перечисления (enum).
    * Ссылки и указатели.
