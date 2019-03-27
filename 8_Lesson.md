@@ -7,7 +7,7 @@
    * Нельзя использовать типы с плавающей запятой (float, double)! Исторические проблемы с плавучкой.
 3) Рекурсивное использование шаблонов. - [recursiveTemplate.h](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/recursiveTemplate/recursiveTemplate.h), [recursiveTemplateTest.cpp](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/recursiveTemplate/recursiveTemplateTest.cpp)
 4) Использование нескольких параметров типа.
-5) Параметры типа по умолчанию в шаблонах.
+5) Параметры типа по умолчанию в шаблонах. - [stack.h](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/stack/stack.h), [stackTest.cpp](https://github.com/Vipon/CPP_lessons/blob/master/8_Lesson/stack/stackTest.cpp)
    * template<class T = int> (можно использовать в шаблонах класса, нельзя в функциях (исторически)).
    * template<int val = 0> (и там и там можно использовать).
 6) Специализация шаблона.
