@@ -2,6 +2,23 @@
 ## Библиотека STL
 
 ## **string**
+Для работы c классом **string** необходимо подключить библиотеку **<string>**.
+
+В реальности **string** - **typedef basic_string<char> string;**
+
+Некоторые интересные конструкторы:
+ * Конструктор, основанный на диапазоне, - template<class lter> string(Iter begin, Iter end);. Диапазон начинается на begin(включая) и заканчивается, не включая, на end.
+ * Конструктор переноса - string(string&& str) noexcept; **C++11**.
+
+Другие строки:
+ * typedef basic_string<char> string;
+ * typedef basic_string<wchar_t> wstring; 
+   * wchar_t - достаточно для unicode на системе (нет точного размера). Добавлен в язык СИ в 1995 году.
+ * typedef basic_string<charl6_t> ul6string; 
+   * **C++11** char16_t - символьные данные, размер фиксированный (16 бит)
+ * typedef basic_string<char32_t> u32string; 
+   * **C++11** char32_t - символьные данные, размер фиксированный (32 бит)
+
 ## **vector**
 **vector** - шаблонный класс для работы с массивами переменной длины.
 ## **valarray**
