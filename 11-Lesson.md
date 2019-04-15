@@ -29,4 +29,4 @@ OutputIt transform(InputIt first1, InputIt last1, OutputIt d_first,
 ![](https://github.com/Vipon/CPP_lessons/blob/master/figures/11_Lesson/STL_functors.png)
 
 # Лямбда функции
-[ auto-variables ]( parameters ) { function-body }
+\[ auto-variables \]( parameters ) { function-body }
